@@ -41,6 +41,8 @@ async function main() {
     },
   });
 
+  
+
   const userQuery = await readlineSync.question("Enter query --> ");
   const response1 = await chat.sendMessage({
     message: userQuery,
